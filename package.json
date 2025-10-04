@@ -1,0 +1,41 @@
+{
+  "name": "npm-pkg-updater",
+  "version": "1.0.0",
+  "description": "update dependencies to latest version",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "run-p type-check \"build-only {@}\" --",
+    "preview": "vite preview",
+    "build-only": "vite build",
+    "type-check": "vue-tsc --build"
+  },
+  "dependencies": {
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@tsconfig/node24": "^24.0.1",
+    "@types/node": "^24.6.2",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "npm-run-all2": "^8.0.4",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.9",
+    "vite-plugin-vue-devtools": "^8.0.2",
+    "vue-tsc": "^3.1.0"
+  },
+  "homepage": "https://github.com/Super12138/npm-pkg-updater#readme",
+  "bugs": {
+    "url": "https://github.com/Super12138/npm-pkg-updater/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Super12138/npm-pkg-updater.git"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "license": "GPL-3.0",
+  "author": "Super12138",
+  "packageManager": "pnpm@10.17.1"
+}
