@@ -36,6 +36,5 @@
     "node": "^20.19.0 || >=22.12.0"
   },
   "license": "GPL-3.0",
-  "author": "Super12138",
-  "packageManager": "pnpm@10.17.1"
+  "author": "Super12138"
 }
